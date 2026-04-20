@@ -1,0 +1,17 @@
+build/
+install/
+log/
+devel/
+
+*.sage.py
+
+\.catkin_workspace
+catkin_tools/
+
+\.vscode/
+*.swp
+*.swo
+*~
+
+\.devpod/
+devpod-*
