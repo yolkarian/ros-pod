@@ -9,6 +9,17 @@ development with local Docker and VSCodium:
 Both containers are build-focused. They include ROS base tooling, compilers,
 debuggers, `rosdep`, `vcstool`, and editor settings/extensions for VSCodium.
 
+**Prerequisites**:
+
+- [DevPod](https://devpod.sh) CLI
+- [DevPod](https://devpod.sh) Desktop (Optional recommended for managing dev containers)
+- [Docker](https://docs.docker.com/get-docker/)
+- [VSCodium](https://vscodium.com)
+
+DevPod also supports other IDEs such as VS Code, Cursor, etc., but they may 
+require additional setup.
+
+
 ## One-time local setup
 
 Add the Docker provider to DevPod and optionally make `codium` the default IDE:
